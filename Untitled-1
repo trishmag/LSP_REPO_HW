@@ -1,0 +1,2 @@
+javac src/org/howard/edu/lsp/assignment1/HelloWorld.java
+java -cp src org.howard.edu.lsp.assignment1.HelloWorld
